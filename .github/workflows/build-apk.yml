@@ -23,7 +23,8 @@ jobs:
 
       - name: Unzip Project and Build APK
         run: |
-          unzip -o GeoFlowMapAnimator_Android.zip
+          ls -la
+          unzip -o "*.zip"
           cd GeoFlowMapAnimator
           gradle assembleDebug --no-daemon
 
